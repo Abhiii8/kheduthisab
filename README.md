@@ -28,4 +28,19 @@
 
 ---
 
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+|-------|--------------|
+| **Frontend / App** | Flutter, Dart (Android, iOS & Web) |
+| **State Management** | Provider |
+| **Backend & Email** | PHP (REST API with PDO), PHPMailer |
+| **Database & Storage** | MySQL, SQLite (`sqflite`), `flutter_secure_storage`, `shared_preferences` |
+| **UI & Data Visualization** | Material Design, `fl_chart`, `google_fonts`, `flutter_svg`, `shimmer` |
+| **PDF & Reporting** | `pdf`, `printing` |
+| **Localization** | `easy_localization`, `intl` (English & Gujarati) |
+| **Device & Security** | `local_auth` (Biometrics), `speech_to_text` (Voice Input), `geolocator`, `geocoding` |
+
+---
+
 © 2026 Khedut Hisab. All Rights Reserved.
